@@ -9,3 +9,6 @@ def plot1():
     plt.show()
     
     print('asldfjs')
+
+if __name__ == '__main__':
+    print('main.py called')
